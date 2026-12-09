@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=200&section=header&text=SHAURYA%20GUPTA&fontSize=50&fontColor=fff&animation=fadeIn&desc=Building%20End-to-End%20AI%20Systems%20%26%20Scalable%20Backends&descAlignY=65&descSize=20)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=200&section=header&text=SHAURYA%20GUPTA&fontSize=50&fontColor=fff&animation=fadeIn&desc=Building%20AI%20Systems%20and%20Scalable%20Backends&descAlignY=65&descSize=20)
 
 ### 2nd Year CSE (AI & ML) | Systems & Backend Engineer
 
@@ -37,13 +37,13 @@ I build complete, end-to-end systems. My focus is on architecture, data integrit
 
 ### GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shauryagupta4&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&hide=stars" alt="GitHub Stats" />
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shauryagupta4&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&hide=stars)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shauryagupta4&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&hide=html,css)
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shauryagupta4&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&hide=html,css" alt="Top Languages" />
+</p>
 
 ---
 
@@ -59,12 +59,10 @@ I build complete, end-to-end systems. My focus is on architecture, data integrit
 
 I am always open to discussing system design, ML architectures, or potential internship opportunities.
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaurya-gupta-cse-aiml/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaurya04.2007@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shauryagupta4)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/shaurya-gupta-cse-aiml/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shaurya04.2007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Shauryagupta4"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=100&section=footer)
